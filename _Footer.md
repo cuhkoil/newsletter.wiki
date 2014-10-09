@@ -1,0 +1,1 @@
+Open Innovation Lab: the hub for promoting open source, open data, open culture and technology entrepreneurship. http://cuhkoil.org
