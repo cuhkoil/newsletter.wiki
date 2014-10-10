@@ -8,3 +8,25 @@ This guide points to several locations that may announce events of OIL's interes
 
 ## Sources/ Channels
 
+### Official Institution
+* [The Pi Center of CUHK](http://acehub.hk/picentre)
+
+### Facebook community page:
+Some useful community on Facebook
+* Code for Hong Kong
+* ODHK Chinese
+* Hong Kong Python User Group (HKPUG)
+* Open data Hong Kong
+* Hong Kong Web Developers / Computer Programmers
+* Hong Kong Linux User Group (HKLUG)
+* Hong Kong Big Data
+* HackJamHK
+
+### Meetup website
+* Dim Sum Lab
+* Codeaholics
+* AppStartup
+* Hong Kong App Innovators | iPhone | iPad | iPod | Android
+
+You can add the event information to the Googlesheet of the preparing newsletter.
+The index of Google sheet can be found on the [newletter website](http://cuhkoil.org/newsletter)
