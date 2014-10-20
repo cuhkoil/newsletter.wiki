@@ -15,6 +15,7 @@ This guide points to several locations that may announce events of OIL's interes
 
 * The OpenClass event list: http://openclass.hk/activity/
 * The OpenSourceHongKong calendar: http://opensource.hk/en/calendar
+* StartupHK Calendar: http://www.startupshk.com/calendar/
 
 ### Facebook community page:
 Some useful community on Facebook
