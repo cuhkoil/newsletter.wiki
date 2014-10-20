@@ -28,6 +28,7 @@ Some useful community on Facebook
 * Hong Kong Big Data
 * HackJamHK
 * CityU Reading Club: https://www.facebook.com/groups/72484354159/
+* CityU Apps Lab: https://www.facebook.com/groups/72484354159/
 
 ### Meetup website
 * Dim Sum Lab
