@@ -11,6 +11,11 @@ This guide points to several locations that may announce events of OIL's interes
 ### Official Institution
 * [The Pi Center of CUHK](http://acehub.hk/picentre)
 
+### Existing Aggregations/ Calendars
+
+* The OpenClass event list: http://openclass.hk/activity/
+* The OpenSourceHongKong calendar: http://opensource.hk/en/calendar
+
 ### Facebook community page:
 Some useful community on Facebook
 * Code for Hong Kong
