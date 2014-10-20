@@ -8,8 +8,10 @@ This guide points to several locations that may announce events of OIL's interes
 
 ## Sources/ Channels
 
-### Official Institution
+### Institutions/ Organizations
+
 * [The Pi Center of CUHK](http://acehub.hk/picentre)
+* [The AppsLab@CityU](http://appslab.hk/events.html)
 
 ### Existing Aggregations/ Calendars
 
