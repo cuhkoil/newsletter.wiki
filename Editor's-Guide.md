@@ -21,14 +21,14 @@ This guide points to several locations that may announce events of OIL's interes
 
 ### Facebook community page:
 Some useful community on Facebook
-* Code for Hong Kong
-* ODHK Chinese
-* Hong Kong Python User Group (HKPUG)
-* Open data Hong Kong
-* Hong Kong Web Developers / Computer Programmers
-* Hong Kong Linux User Group (HKLUG)
-* Hong Kong Big Data
-* HackJamHK
+* Code for Hong Kong: https://www.facebook.com/groups/code4hk/
+* ODHK Chinese: https://www.facebook.com/groups/opendatahk/?fref=ts
+* Hong Kong Python User Group (HKPUG): https://www.facebook.com/groups/hkpug/
+* Open data Hong Kong https://www.facebook.com/groups/opendatahongkong/
+* Hong Kong Web Developers / Computer Programmers: https://www.facebook.com/groups/4015414797/
+* Hong Kong Linux User Group (HKLUG): https://www.facebook.com/groups/hklug/
+* Hong Kong Big Data: https://www.facebook.com/groups/hkbigdata/
+* HackJamHK: https://www.facebook.com/groups/hackjamhk/
 * CityU Reading Club: https://www.facebook.com/groups/72484354159/
 * CityU Apps Lab: https://www.facebook.com/groups/72484354159/
 
