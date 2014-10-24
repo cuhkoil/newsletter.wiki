@@ -33,10 +33,11 @@ Some useful community on Facebook
 * CityU Apps Lab: https://www.facebook.com/groups/72484354159/
 
 ### Meetup website
-* Dim Sum Lab
-* Codeaholics
-* AppStartup
-* Hong Kong App Innovators | iPhone | iPad | iPod | Android
+* Dim Sum Lab: http://www.meetup.com/dimsumlabs/
+* Codeaholics: http://www.meetup.com/codeaholics/
+* AppStartup: http://www.meetup.com/AppStartup/
+* Hong Kong App Innovators | iPhone | iPad | iPod | Android: http://www.meetup.com/Hong-Kong-App-Innovators-iPhone-iPad-iPod-Android/
+* CUPA reading Club: http://www.meetup.com/CUPA-ReadingClub/
 
 You can add the event information to the Googlesheet of the preparing newsletter.
 The index of Google sheet can be found on the [newletter website](http://cuhkoil.org/newsletter)
