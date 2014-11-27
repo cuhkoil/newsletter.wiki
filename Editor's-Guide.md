@@ -12,6 +12,7 @@ This guide points to several locations that may announce events of OIL's interes
 
 * [The Pi Center of CUHK](http://acehub.hk/picentre)
 * [The AppsLab@CityU](http://appslab.hk/events.html)
+* [The Incu-Lab](http://www.incu-lab.org/2014dec-iceclub/)
 
 ### Existing Aggregations/ Calendars
 
