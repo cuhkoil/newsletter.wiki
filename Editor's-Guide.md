@@ -17,7 +17,7 @@ This guide points to several locations that may announce events of OIL's interes
 ### Existing Aggregations/ Calendars
 
 * The OpenClass event list: http://openclass.hk/activity/
-* The OpenSourceHongKong calendar: http://opensource.hk/en/calendar
+* The OpenSourceHongKong calendar: http://opensource.hk/event
 * StartupHK Calendar: http://www.startupshk.com/calendar/
 * HUKAPP: http://hukapp.co
 * ITFest: http://www.itfest.hk/template?series=2&lang=en
