@@ -19,6 +19,8 @@ This guide points to several locations that may announce events of OIL's interes
 * The OpenClass event list: http://openclass.hk/activity/
 * The OpenSourceHongKong calendar: http://opensource.hk/en/calendar
 * StartupHK Calendar: http://www.startupshk.com/calendar/
+* HUKAPP: http://hukapp.co
+* ITFest: http://www.itfest.hk/template?series=2&lang=en
 
 ### Facebook community page:
 Some useful community on Facebook
@@ -39,6 +41,7 @@ Some useful community on Facebook
 * AppStartup: http://www.meetup.com/AppStartup/
 * Hong Kong App Innovators | iPhone | iPad | iPod | Android: http://www.meetup.com/Hong-Kong-App-Innovators-iPhone-iPad-iPod-Android/
 * CUPA reading Club: http://www.meetup.com/CUPA-ReadingClub/
+* The Hong Kong Expats: http://www.meetup.com/The-Hong-Kong-Expats/
 
 You can add the event information to the Googlesheet of the preparing newsletter.
 The index of Google sheet can be found on the [newletter website](http://cuhkoil.org/newsletter)
