@@ -26,10 +26,10 @@ Using the name similar to former one, e.g. **20151016**
  
 in the former example.
 
-* With this id, we can create the item in `url` and `edit_url` columns, by copying from former one and replacing the
-id part.
+* With this id, we can create the item in `url` and `edit_url` columns, by copying from former one and replacing the id part.
 
-> e.g. the **url** should have this form `https://spreadsheets.google.com/feeds/list/**1agyxKbKbzgNNprA0UqWSzesxnCjNAdERUzYZ0dkMObw**/od6/public/values?alt=json`, the id part is the bold one. And **edit_url** has the similar case.
+> e.g. the **url** should have this form 
+https://spreadsheets.google.com/feeds/list/1_CzoAvgYpX9BSUDZXNhAVQUfWG4DnX5NBSatpxQmyR4/od6/public/values?alt=json, the id part is **1_CzoAvgYpX9BSUDZXNhAVQUfWG4DnX5NBSatpxQmyR4**. And **edit_url** has the similar case.
 
 ***
 
@@ -43,8 +43,7 @@ id part.
 
 * After you finish the Google Form, you can change the status to `published` in `list.form`. Do remember to check the website [CUHKOIL Newsletter](http://cuhkoil.org/index.php/newsletter/). If you click the **GDoc**, it should redirect you to the Google Form.
 
-[This part will be done by Jonathan]
-* Use python code to render the newsletter page, before upload it to the server. Finally everything will be ready for newsletter email.
+* [This part will be done by Jonathan] Use python code to render the newsletter page, before upload it to the server. Finally everything will be ready for newsletter email.
 
 ***
 
