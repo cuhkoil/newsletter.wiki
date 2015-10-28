@@ -20,7 +20,8 @@ Using the name similar to former one, e.g. **20151016**
 
 > `https://docs.google.com/spreadsheets/d/1agyxKbKbzgNNprA0UqWSzesxnCjNAdERUzYZ0dkMObw/pubhtml`
 
-* Here we need to know, each google form have one `unique id` for itself, the unique is 
+* Here we need to know, each google form has one `unique id` for itself, the unique id is
+ 
 > 1agyxKbKbzgNNprA0UqWSzesxnCjNAdERUzYZ0dkMObw
  
 in the former example.
